@@ -1,3 +1,4 @@
+-Munisha
 Card : As a user i want to be able to switch in between the easy and hard game moves, in order to play according to my mood. Depending whether i want to challenge my self or not.
 
 Conversation:
