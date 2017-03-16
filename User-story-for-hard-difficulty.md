@@ -22,6 +22,6 @@ V: Hard difficulty can make the game more challenging which can be fun for a lot
 
 E: It is estimable because it can be implemented by working around existing features without much hassle.
 
-S: It is only of two difficulty settings that needs to be implemented and changes two existing features.
+S: It is only one of two difficulty settings that needs to be implemented and changes two existing features.
 
 T: Random computer ship placement can be tested by firing at specific locations. If a computer gets a hit, the entire ship will turn red.
