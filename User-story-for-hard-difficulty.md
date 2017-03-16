@@ -2,7 +2,7 @@
 
 **The Card**
 
-As the user, I want a hard computer difficulty option, so that the game can be made more challenging and fun.
+As a user, I want a hard computer difficulty option, so that the game can be made more challenging and fun.
 
 **Conversation**
 * Computer places ships in random locations.
