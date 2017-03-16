@@ -12,6 +12,8 @@ As the user, I want a hard computer difficulty option, so that the game can be m
 * Computer ships will be placed randomly every game, and this can tested by firing at spots that were a 'hit' before.
 * On hitting a user ship, the entire ship will turn red indicating that it has sunk.
 
+**INVEST**
+
 I: Modification of existing features.
 
 N: We can work around our method for sinking an entire ship, and also for randomizing ship spawn location.
