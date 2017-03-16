@@ -8,7 +8,7 @@ As the user, I want a hard computer difficulty option, so that the game can be m
 * If computer hits a ship, the entire ship is sunk.
 
 **Confirmation**
-* Computer ships will be placed randomly every game, and this can tested by firing at specific locations.
+* Computer ships will be placed randomly every game, and this can tested by firing at spots that were a 'hit' before.
 * On hitting a user ship, the entire ship will turn red indicating that it has sunk.
 
 I: Modification of existing features.
@@ -21,4 +21,4 @@ E: It is estimable because it can be implemented by working around existing feat
 
 S: It is only of two difficulty settings that needs to be implemented and changes two existing features.
 
-T: Random computer ship placement can be tested by firing at spots that were a 'hit' before. If a computer gets a hit, the entire ship will turn red.
+T: Random computer ship placement can be tested by firing at specific locations. If a computer gets a hit, the entire ship will turn red.
