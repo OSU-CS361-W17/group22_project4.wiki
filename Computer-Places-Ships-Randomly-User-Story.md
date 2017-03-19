@@ -1,3 +1,5 @@
+Abdulrahman Alfayez
+
 The Card:
 
 As a user, I want the computer to place the ships in random places instead of fixed places.
